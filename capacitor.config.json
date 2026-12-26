@@ -1,0 +1,9 @@
+{
+  "appId": "com.safeora.app",
+  "appName": "Safeora",
+  "webDir": "public",
+  "server": {
+    "url": "http://10.104.217.98:3000",
+    "cleartext": true
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Safeora</string>
+    <string name="title_activity_main">Safeora</string>
+    <string name="package_name">com.safeora.app</string>
+    <string name="custom_url_scheme">com.safeora.app</string>
+</resources>
